@@ -15,7 +15,7 @@ BoxJs订阅地址：https://raw.githubusercontent.com/Toperlock/Quantumult/main/
 
 const $ = new Env("查询油价");
 // 默认福建
-var region = $.getdata("oilArea") || "guangdong/chaozhou/chaoan";
+var region = $.getdata("oilArea") || "fujian";
 
 
 const query_addr = `http://m.qiyoujiage.com/${region}.shtml`;
