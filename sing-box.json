@@ -1,0 +1,466 @@
+{
+  "log": {
+    "level": "info",
+    "timestamp": true
+  },
+  "dns": {
+    "servers": [
+      {
+        "tag": "google",
+        "address": "tls://8.8.8.8"
+      },
+      {
+        "tag": "local",
+        "address": "223.5.5.5",
+        "detour": "direct"
+      }
+    ],
+    "rules": [
+      {
+        "outbound": "any",
+        "server": "local"
+      }
+    ],
+    "strategy": "ipv4_only"
+  },
+  "inbounds": [
+    {
+      "type": "mixed",
+      "tag": "mixed-in",
+      "listen": "127.0.0.1",
+      "listen_port": 7890,
+      "sniff": true,
+      "sniff_override_destination": true
+    }
+  ],
+  "outbounds": [
+    {
+      "type": "selector",
+      "tag": "🚀 节点选择",
+      "outbounds": [
+        "🔯 香港自动",
+        "🔯 日本自动",
+        "🔯 美国自动",
+        "🔯 台湾自动",
+        "🔯 狮城自动",
+        "🔯 韩国自动",
+        "🇭🇰 香港节点",
+        "🇯🇵 日本节点",
+        "🇺🇸 美国节点",
+        "🇹🇼 台湾节点",
+        "🇸🇬 狮城节点",
+        "🇰🇷 韩国节点",
+        "🐸 手动切换",
+        "DIRECT"
+      ]
+    },
+    {
+      "type": "selector",
+      "tag": "📹 YouTube",
+      "outbounds": [
+        "🚀 节点选择",
+        "🔯 香港自动",
+        "🔯 日本自动",
+        "🔯 美国自动",
+        "🔯 台湾自动",
+        "🔯 狮城自动",
+        "🔯 韩国自动",
+        "🇭🇰 香港节点",
+        "🇯🇵 日本节点",
+        "🇺🇸 美国节点",
+        "🇹🇼 台湾节点",
+        "🇸🇬 狮城节点",
+        "🇰🇷 韩国节点",
+        "🐸 手动切换",
+        "DIRECT"
+      ]
+    },
+    {
+      "type": "selector",
+      "tag": "🤖 OpenAI",
+      "outbounds": [
+        "🚀 节点选择",
+        "🔯 香港自动",
+        "🔯 日本自动",
+        "🔯 美国自动",
+        "🔯 台湾自动",
+        "🔯 狮城自动",
+        "🔯 韩国自动",
+        "🇭🇰 香港节点",
+        "🇯🇵 日本节点",
+        "🇺🇸 美国节点",
+        "🇹🇼 台湾节点",
+        "🇸🇬 狮城节点",
+        "🇰🇷 韩国节点",
+        "🐸 手动切换",
+        "DIRECT"
+      ]
+    },
+    {
+      "type": "selector",
+      "tag": "🍀 Google",
+      "outbounds": [
+        "🚀 节点选择",
+        "🔯 香港自动",
+        "🔯 日本自动",
+        "🔯 美国自动",
+        "🔯 台湾自动",
+        "🔯 狮城自动",
+        "🔯 韩国自动",
+        "🇭🇰 香港节点",
+        "🇯🇵 日本节点",
+        "🇺🇸 美国节点",
+        "🇹🇼 台湾节点",
+        "🇸🇬 狮城节点",
+        "🇰🇷 韩国节点",
+        "🐸 手动切换",
+        "DIRECT"
+      ]
+    },
+    {
+      "type": "selector",
+      "tag": "👨‍💻 Github",
+      "outbounds": [
+        "🚀 节点选择",
+        "🔯 香港自动",
+        "🔯 日本自动",
+        "🔯 美国自动",
+        "🔯 台湾自动",
+        "🔯 狮城自动",
+        "🔯 韩国自动",
+        "🇭🇰 香港节点",
+        "🇯🇵 日本节点",
+        "🇺🇸 美国节点",
+        "🇹🇼 台湾节点",
+        "🇸🇬 狮城节点",
+        "🇰🇷 韩国节点",
+        "🐸 手动切换",
+        "DIRECT"
+      ]
+    },
+    {
+      "type": "selector",
+      "tag": "🐬 OneDrive",
+      "outbounds": [
+        "🚀 节点选择",
+        "🔯 香港自动",
+        "🔯 日本自动",
+        "🔯 美国自动",
+        "🔯 台湾自动",
+        "🔯 狮城自动",
+        "🔯 韩国自动",
+        "🇭🇰 香港节点",
+        "🇯🇵 日本节点",
+        "🇺🇸 美国节点",
+        "🇹🇼 台湾节点",
+        "🇸🇬 狮城节点",
+        "🇰🇷 韩国节点",
+        "🐸 手动切换",
+        "DIRECT"
+      ]
+    },
+    {
+      "type": "selector",
+      "tag": "🎵 TikTok",
+      "outbounds": [
+        "🚀 节点选择",
+        "🔯 香港自动",
+        "🔯 日本自动",
+        "🔯 美国自动",
+        "🔯 台湾自动",
+        "🔯 狮城自动",
+        "🔯 韩国自动",
+        "🇭🇰 香港节点",
+        "🇯🇵 日本节点",
+        "🇺🇸 美国节点",
+        "🇹🇼 台湾节点",
+        "🇸🇬 狮城节点",
+        "🇰🇷 韩国节点",
+        "🐸 手动切换",
+        "DIRECT"
+      ]
+    },
+    {
+      "type": "selector",
+      "tag": "🎥 Netflix",
+      "outbounds": [
+        "🚀 节点选择",
+        "🔯 香港自动",
+        "🔯 日本自动",
+        "🔯 美国自动",
+        "🔯 台湾自动",
+        "🔯 狮城自动",
+        "🔯 韩国自动",
+        "🇭🇰 香港节点",
+        "🇯🇵 日本节点",
+        "🇺🇸 美国节点",
+        "🇹🇼 台湾节点",
+        "🇸🇬 狮城节点",
+        "🇰🇷 韩国节点",
+        "🐸 手动切换",
+        "DIRECT"
+      ]
+    },
+    {
+      "type": "selector",
+      "tag": "📲 Telegram",
+      "outbounds": [
+        "🚀 节点选择",
+        "🔯 香港自动",
+        "🔯 日本自动",
+        "🔯 美国自动",
+        "🔯 台湾自动",
+        "🔯 狮城自动",
+        "🔯 韩国自动",
+        "🇭🇰 香港节点",
+        "🇯🇵 日本节点",
+        "🇺🇸 美国节点",
+        "🇹🇼 台湾节点",
+        "🇸🇬 狮城节点",
+        "🇰🇷 韩国节点",
+        "🐸 手动切换",
+        "DIRECT"
+      ]
+    },
+    {
+      "type": "selector",
+      "tag": "🐸 手动切换",
+      "outbounds": [
+        "🔯 香港自动",
+        "🔯 日本自动",
+        "🔯 美国自动",
+        "🔯 台湾自动",
+        "🔯 狮城自动",
+        "🔯 韩国自动",
+        "🇭🇰 香港节点",
+        "🇯🇵 日本节点",
+        "🇺🇸 美国节点",
+        "🇹🇼 台湾节点",
+        "🇸🇬 狮城节点",
+        "🇰🇷 韩国节点",
+        "DIRECT"
+      ]
+    },
+    {
+      "type": "selector",
+      "tag": "🇭🇰 香港节点",
+      "outbounds": [],
+      "filter": [
+        "🇭🇰|HK|hk|香港|港|HongKong"
+      ]
+    },
+    {
+      "type": "selector",
+      "tag": "🇯🇵 日本节点",
+      "outbounds": [],
+      "filter": [
+        "🇯🇵|JP|jp|日本|日|Japan"
+      ]
+    },
+    {
+      "type": "selector",
+      "tag": "🇺🇸 美国节点",
+      "outbounds": [],
+      "filter": [
+        "🇺🇸|US|us|美国|美|United States"
+      ]
+    },
+    {
+      "type": "selector",
+      "tag": "🇹🇼 台湾节点",
+      "outbounds": [],
+      "filter": [
+        "🇹🇼|TW|tw|台湾|台|Taiwan"
+      ]
+    },
+    {
+      "type": "selector",
+      "tag": "🇸🇬 狮城节点",
+      "outbounds": [],
+      "filter": [
+        "🇸🇬|SG|sg|狮城|Singapore"
+      ]
+    },
+    {
+      "type": "selector",
+      "tag": "🇰🇷 韩国节点",
+      "outbounds": [],
+      "filter": [
+        "🇰🇷|KR|kr|韩国|韓|Korea"
+      ]
+    },
+    {
+      "type": "urltest",
+      "tag": "🔯 香港自动",
+      "outbounds": [],
+      "filter": [
+        "🇭🇰|HK|hk|香港|港|HongKong"
+      ],
+      "url": "http://www.gstatic.com/generate_204",
+      "interval": "10m",
+      "tolerance": 50
+    },
+    {
+      "type": "urltest",
+      "tag": "🔯 日本自动",
+      "outbounds": [],
+      "filter": [
+        "🇯🇵|JP|jp|日本|日|Japan"
+      ],
+      "url": "http://www.gstatic.com/generate_204",
+      "interval": "10m",
+      "tolerance": 50
+    },
+    {
+      "type": "urltest",
+      "tag": "🔯 美国自动",
+      "outbounds": [],
+      "filter": [
+        "🇺🇸|US|us|美国|美|United States"
+      ],
+      "exclude": [
+        "🇭🇰|HK|hk|香港|港|HongKong"
+      ],
+      "url": "http://www.gstatic.com/generate_204",
+      "interval": "10m",
+      "tolerance": 50
+    },
+    {
+      "type": "urltest",
+      "tag": "🔯 台湾自动",
+      "outbounds": [],
+      "filter": [
+        "🇹🇼|TW|tw|台湾|台|Taiwan"
+      ],
+      "url": "http://www.gstatic.com/generate_204",
+      "interval": "10m",
+      "tolerance": 50
+    },
+    {
+      "type": "urltest",
+      "tag": "🔯 狮城自动",
+      "outbounds": [],
+      "filter": [
+        "🇸🇬|SG|sg|狮城|Singapore"
+      ],
+      "url": "http://www.gstatic.com/generate_204",
+      "interval": "10m",
+      "tolerance": 50
+    },
+    {
+      "type": "urltest",
+      "tag": "🔯 韩国自动",
+      "outbounds": [],
+      "filter": [
+        "🇰🇷|KR|kr|韩国|韓|Korea"
+      ],
+      "url": "http://www.gstatic.com/generate_204",
+      "interval": "10m",
+      "tolerance": 50
+    },
+    {
+      "type": "direct",
+      "tag": "DIRECT"
+    },
+    {
+      "type": "block",
+      "tag": "REJECT"
+    },
+    {
+      "type": "dns",
+      "tag": "dns-out"
+    }
+  ],
+  "route": {
+    "rules": [
+      {
+        "protocol": "dns",
+        "outbound": "dns-out"
+      },
+      {
+        "domain_suffix": [
+          "youtube.com",
+          "googlevideo.com",
+          "ytimg.com"
+        ],
+        "outbound": "📹 YouTube"
+      },
+      {
+        "domain_suffix": [
+          "openai.com",
+          "ai.com"
+        ],
+        "outbound": "🤖 OpenAI"
+      },
+      {
+        "domain_suffix": [
+          "google.com",
+          "googleapis.com",
+          "gstatic.com"
+        ],
+        "outbound": "🍀 Google"
+      },
+      {
+        "domain_suffix": [
+          "github.com",
+          "githubusercontent.com",
+          "githubassets.com"
+        ],
+        "outbound": "👨‍💻 Github"
+      },
+      {
+        "domain_suffix": [
+          "onedrive.com",
+          "1drv.com",
+          "sharepoint.com"
+        ],
+        "outbound": "🐬 OneDrive"
+      },
+      {
+        "domain_suffix": [
+          "tiktok.com",
+          "tiktokcdn.com",
+          "muscdn.com"
+        ],
+        "outbound": "🎵 TikTok"
+      },
+      {
+        "domain_suffix": [
+          "netflix.com",
+          "nflxvideo.net",
+          "nflxext.com"
+        ],
+        "outbound": "🎥 Netflix"
+      },
+      {
+        "domain_suffix": [
+          "telegram.org",
+          "t.me"
+        ],
+        "outbound": "📲 Telegram"
+      },
+      {
+        "ip_cidr": [
+          "91.108.4.0/22",
+          "91.108.8.0/22",
+          "91.108.12.0/22",
+          "91.108.16.0/22",
+          "91.108.56.0/22",
+          "95.161.64.0/20",
+          "149.154.160.0/20"
+        ],
+        "outbound": "📲 Telegram"
+      },
+      {
+        "geoip": "cn",
+        "outbound": "DIRECT"
+      },
+      {
+        "geosite": "cn",
+        "outbound": "DIRECT"
+      }
+    ],
+    "final": "🚀 节点选择",
+    "auto_detect_interface": true
+  }
+}
